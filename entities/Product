@@ -1,0 +1,66 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Product name"
+    },
+    "description": {
+      "type": "string",
+      "description": "Product description"
+    },
+    "price": {
+      "type": "number",
+      "description": "Price in INR"
+    },
+    "original_price": {
+      "type": "number",
+      "description": "Original price before discount"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "cashews",
+        "almonds",
+        "pistachios",
+        "kishmish",
+        "ladu",
+        "combo"
+      ],
+      "description": "Product category"
+    },
+    "weight": {
+      "type": "string",
+      "description": "Weight/quantity (e.g., 250g, 500g, 1kg)"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Product image URL"
+    },
+    "in_stock": {
+      "type": "boolean",
+      "default": true
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "rating": {
+      "type": "number",
+      "description": "Average rating out of 5"
+    },
+    "benefits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Health benefits"
+    }
+  },
+  "required": [
+    "name",
+    "price",
+    "category"
+  ]
+}
